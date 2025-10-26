@@ -1,0 +1,32 @@
+
+.naveg{
+    height: 200px;
+    padding: 0px;
+    margin: 25px;
+    width: 1200px;
+}
+.titulo{
+    background-color: rgba(5, 46, 83, 0.635);
+    padding: 15px;
+    margin: 25px;
+}
+img{
+    position: fluid;
+    width: 200px;
+    height: 200px;
+}
+.texto1{
+    margin: 25px;
+}
+.ender{
+    margin: 25px;
+}
+.ender img{
+    width: 500px;
+}
+.color{
+    margin: 25px;
+}
+.contador{
+    margin: 25px;
+}
